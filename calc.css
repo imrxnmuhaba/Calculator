@@ -1,0 +1,68 @@
+body {
+  background: linear-gradient(90deg,rgb(143, 18, 132) 10%,rgb(47, 55, 170) 90%);
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+button{
+  width: 3em;
+  height: 3em;
+  border-radius: 2em;
+  border: none;
+  font-size: large;
+  background: rgb(20, 20, 19);
+  color: yellow;
+}
+button:hover{
+  background: #000;
+}
+.container{
+  display: flex;
+  justify-content: space-evenly;
+  background: rgb(190, 185, 185);
+  height: 30em;
+  width: 21rem;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 2em;
+  box-shadow: 0 8px 32px 0 rgba(255, 51, 0, 0.4);
+  margin-top: 5em;
+}
+.main{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  width: 300px;
+  height: 300px;
+  margin-left: 1.9em;
+  
+}
+ /* Tailwind: min-w-0 grow bg-gray-800 py-1.5 pr-3 pl-1 text-base text-white placeholder:text-gray-500 focus:outline-none sm:text-sm/6 */
+.display {
+  min-width: 0;
+  flex-grow: 1;
+  background-color: #2673df; /* gray-800 */
+  padding-top: 0.375rem;     /* py-1.5 */
+  padding-bottom: 0.375rem;
+  padding-right: 0.75rem;    /* pr-3 */
+  padding-left: 0.25rem;     /* pl-1 */
+  font-size: 1rem;           /* text-base */
+  color: #fff;               /* text-white */
+  outline: none; 
+    border: none;
+  margin-left: 1em;
+  border-radius: 10px;            /* focus:outline-none */
+}
+
+.display::placeholder {
+  color: #03102b;            /* placeholder:text-gray-500 */
+}
+
+/* Responsive: sm:text-sm/6 (approximate) */
+@media (min-width: 640px) {
+  .display {
+    font-size: 1rem; /* text-sm/6 is not a standard Tailwind class, so using 1rem as a safe default */
+    line-height: 1.5;
+  }
+}
